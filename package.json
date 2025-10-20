@@ -1,6 +1,6 @@
 {
-  "name": "cs3398-react-calculator",
-  "homepage": "https://cs3398reactcalculator.firebaseapp.com/",
+  "name": "sapnil-react-calculator-firebase",
+  "homepage": "https://react-calculator-firebas-deb27.web.app",
   "version": "0.1.0",
   "license": "MIT",
   "devDependencies": {
